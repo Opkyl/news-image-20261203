@@ -1,4 +1,8 @@
-# World News in One Image — Thursday, 3 December 2026
+# news-image-20261203
+
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Opkyl/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Opkyl/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 A make.fun entry for **“Sum up 3 December's world news in one image”**
 (https://make.fun/bounty/news-image-20261203): a program that writes one
@@ -43,7 +47,7 @@ CNN, AP, NPR, Korea JoongAng Daily, and the day's front-page round-ups).
   (1 MiB, 1024×1024). The copy is byte for byte, so two runs write the
   same bytes.
 
-Run it locally:
+## Run it
 
 ```sh
 node tools/render.mjs   # re-render entry.png from render.html
@@ -53,3 +57,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=mtym59tx&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
