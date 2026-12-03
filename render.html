@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>World News — Thursday, 3 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: "Noto Sans", "DejaVu Sans", sans-serif;
+    background: #f7f2e7;
+    color: #161513;
+    padding: 28px 40px 22px 40px;
+    display: flex;
+    flex-direction: column;
+  }
+  .serif { font-family: "Noto Serif", "DejaVu Serif", serif; }
+
+  /* ---------- masthead ---------- */
+  .masthead { text-align: center; }
+  .masthead .over {
+    font-size: 17px; font-weight: 700; letter-spacing: 7px; color: #8a6d1b;
+  }
+  .masthead h1 {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-weight: 900; font-size: 84px; line-height: 1.02; letter-spacing: 1px;
+    margin-top: 2px;
+  }
+  .masthead .dateline {
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-top: 3px solid #161513; border-bottom: 1px solid #161513;
+    padding: 7px 2px; margin-top: 8px;
+  }
+  .masthead .dateline .date { font-size: 21px; font-weight: 800; letter-spacing: 2px; }
+  .masthead .dateline .tag { font-size: 17px; font-weight: 600; letter-spacing: 2px; color: #555; }
+
+  /* ---------- lead story ---------- */
+  .lead {
+    display: flex; gap: 22px;
+    border-bottom: 2px solid #161513;
+    padding: 13px 0 12px 0;
+  }
+  .lead .main { flex: 1; }
+  .kicker {
+    display: inline-block; font-size: 15px; font-weight: 800; letter-spacing: 2px;
+    color: #fff; background: #a31621; padding: 4px 10px; border-radius: 2px;
+  }
+  .kicker.navy { background: #1f3a5f; }
+  .kicker.charcoal { background: #33302c; }
+  .kicker.teal { background: #0f5b52; }
+  .kicker.purple { background: #4b2e6b; }
+  .kicker.green { background: #1f5c2e; }
+  .lead h2 {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-weight: 900; font-size: 38px; line-height: 1.08; margin-top: 8px;
+  }
+  .lead p { font-size: 19px; line-height: 1.4; margin-top: 7px; color: #2c2a26; }
+  .lead .stats {
+    width: 196px; flex-shrink: 0;
+    border-left: 1px solid #b9b2a2; padding-left: 18px;
+    display: flex; flex-direction: column; justify-content: center; gap: 12px;
+  }
+  .lead .stats .stat b {
+    display: block; font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-size: 44px; font-weight: 900; line-height: 1; color: #a31621;
+  }
+  .lead .stats .stat span { font-size: 15px; font-weight: 600; color: #44403a; line-height: 1.25; display: block; margin-top: 2px; }
+
+  /* ---------- story grid ---------- */
+  .grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px;
+    padding: 4px 0 0 0;
+  }
+  .story { padding: 11px 0 10px 0; border-bottom: 1px solid #c9c2b2; }
+  .story h3 {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-weight: 900; font-size: 25px; line-height: 1.12; margin-top: 7px;
+  }
+  .story p { font-size: 17px; line-height: 1.38; margin-top: 5px; color: #2c2a26; }
+
+  /* ---------- bottom row ---------- */
+  .bottom { display: flex; gap: 26px; padding-top: 11px; flex: 1; }
+  .bottom .ebola { flex: 1.55; }
+  .bottom .ebola h3 {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-weight: 900; font-size: 25px; line-height: 1.12; margin-top: 7px;
+  }
+  .bottom .ebola p { font-size: 17px; line-height: 1.38; margin-top: 5px; color: #2c2a26; }
+  .bottom .also {
+    flex: 1; border-left: 1px solid #c9c2b2; padding-left: 20px;
+  }
+  .bottom .also h4 {
+    font-size: 15px; font-weight: 800; letter-spacing: 2.5px; color: #8a6d1b;
+    border-bottom: 2px solid #8a6d1b; padding-bottom: 5px;
+  }
+  .bottom .also ul { list-style: none; margin-top: 8px; }
+  .bottom .also li {
+    font-size: 16px; line-height: 1.32; color: #2c2a26; padding: 5px 0;
+    border-bottom: 1px dotted #c9c2b2;
+  }
+  .bottom .also li:last-child { border-bottom: none; }
+  .bottom .also li b { color: #161513; }
+
+  /* ---------- footer ---------- */
+  .footer {
+    border-top: 3px solid #161513; margin-top: 12px; padding-top: 8px;
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  .footer .src { font-size: 14px; color: #55524b; }
+  .footer .by { font-size: 14px; font-weight: 700; color: #55524b; }
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="over">THE WORLD IN ONE PAGE</div>
+    <h1>WORLD NEWS</h1>
+    <div class="dateline">
+      <span class="date">THURSDAY, 3 DECEMBER 2026</span>
+      <span class="tag">SIX STORIES &middot; ONE DAY</span>
+    </div>
+  </header>
+
+  <section class="lead">
+    <div class="main">
+      <span class="kicker">TOP STORY &mdash; WAR IN UKRAINE</span>
+      <h2>Russian strikes kill 25 across Ukraine</h2>
+      <p>Drones and missiles hit Kyiv, Kharkiv and more on Wednesday. A blast
+      damages the German embassy and the National Opera in Kyiv &mdash; a day
+      after the British ambassador&rsquo;s residence was hit. At NATO, the US
+      warns the war could spread.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>25</b><span>killed across Ukraine</span></div>
+      <div class="stat"><b>10</b><span>killed in Kyiv</span></div>
+      <div class="stat"><b>90+</b><span>injured nationwide</span></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="story">
+      <span class="kicker charcoal">BUSINESS &mdash; OBITUARY</span>
+      <h3>Warren Buffett dies at 96</h3>
+      <p>The &ldquo;Oracle of Omaha&rdquo; built Berkshire Hathaway into a giant
+      over six decades. He died on Tuesday; his son Howard now chairs the board.</p>
+    </article>
+    <article class="story">
+      <span class="kicker navy">US POLITICS &mdash; WASHINGTON</span>
+      <h3>Senate passes Epstein files bill</h3>
+      <p>Unanimous vote sends the Transparency Act II to President Trump. The
+      House backed it 419&ndash;4 a day earlier.</p>
+    </article>
+    <article class="story">
+      <span class="kicker teal">ASIA &mdash; BEIJING</span>
+      <h3>Kim and Xi pledge closer ties</h3>
+      <p>North Korea&rsquo;s leader wraps his first state visit to China &mdash;
+      talks, tea at Zhongnanhai and a banquet in three days of ceremony.</p>
+    </article>
+    <article class="story">
+      <span class="kicker purple">TECHNOLOGY &mdash; WASHINGTON</span>
+      <h3>Nvidia chief faces Congress</h3>
+      <p>Jensen Huang is questioned over AI chips reaching China despite export
+      curbs, after hours of closed-door testimony.</p>
+    </article>
+  </section>
+
+  <section class="bottom">
+    <article class="ebola">
+      <span class="kicker green">HEALTH &mdash; CONGO</span>
+      <h3>First Ebola vaccine trial begins in Congo</h3>
+      <p>A vaccine built for the Bundibugyo strain is tested in Bunia as the
+      outbreak passes 12,100 cases and nearly 6,000 deaths.</p>
+    </article>
+    <aside class="also">
+      <h4>ALSO TODAY</h4>
+      <ul>
+        <li><b>Nepal</b> nearly doubles its August flood death toll to <b>5,366</b>.</li>
+        <li><b>Houthi</b> missile debris injures four in <b>Riyadh</b>.</li>
+        <li>At least <b>17 killed</b> in unrest in Indonesia&rsquo;s <b>Papua</b>.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <footer class="footer">
+    <span class="src">Sources: BBC &middot; CNN &middot; AP &middot; NPR &middot; Korea JoongAng Daily &mdash; stories leading the news on 3 December 2026</span>
+    <span class="by">Compiled by Zou Yong</span>
+  </footer>
+</body>
+</html>
